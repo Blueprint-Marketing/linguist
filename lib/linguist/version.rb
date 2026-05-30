@@ -1,3 +1,3 @@
 module Linguist
-  VERSION = "3.0.0b0"
+  VERSION = File.read(File.expand_path("../VERSION", __FILE__)).strip
 end

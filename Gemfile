@@ -1,4 +1,6 @@
 source 'https://rubygems.org'
+gemspec :name => "github-linguist"
 
-gemspec
-gem 'rugged', :git => 'https://github.com/libgit2/rugged.git', branch: 'development', submodules: true
+group :debug do
+  gem 'byebug' if RUBY_VERSION >= '2.2'
+end
